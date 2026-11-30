@@ -30,6 +30,8 @@ export default {
     vaKennismaking: "https://calendly.com/wietekevandiggele/wiet-als-va-kennismaking",
     matchmakingForm: "https://forms.gle/reES8eCsu8rb3NNd6",
     dipTest: "https://forms.gle/FLyaXEQy8gXZob886",
+    wintersporten: "https://www.wintersporten.nl/",
+    vergelijker: "https://vergelijker.nl/",
     newsletter: "https://wietekevandiggele.activehosted.com/f/10",
     // Wiets vaste Zoom-room (de pagina /zoom/ linkt hierheen)
     zoom: "https://us06web.zoom.us/j/7637392161",
