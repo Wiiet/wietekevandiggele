@@ -11,11 +11,11 @@ export default {
 
   // Cijfers voor merken. Werk ze bij en zet de peildatum erbij.
   stats: {
-    followers: "17.400+", // afgerond naar beneden, zodat het blijft kloppen terwijl Wiet groeit
-    views30d: "2,4 mln",
+    followers: "17.800+", // afgerond naar beneden, zodat het blijft kloppen terwijl Wiet groeit
+    views30d: "2,9 mln",
     storyViews: "4.000+",
     jarenOndernemer: "7",
-    asOf: "november 2026",
+    asOf: "december 2026",
   },
 
   prices: {
