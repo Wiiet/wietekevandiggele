@@ -2,7 +2,8 @@
 layout: layouts/base.njk
 title: "Wieteke van Diggele | Online bestie, business-adviseur en VA"
 ogTitle: "Ik ben Wiet. En ik vind er wat van."
-description: "Ik ben Wiet: online bestie voor 17.000+ volgers en business-bestie voor ondernemers. Bloedje eerlijke reviews voor merken, Aanslingercalls, VA-werk en VA-matchmaking."
+eleventyComputed:
+  description: "Ik ben Wiet: online bestie voor {{ ((site.stats.followersPrefix or '') ~ ' ' ~ site.stats.followers) | trim }} volgers en business-bestie voor ondernemers. Bloedje eerlijke reviews voor merken, Aanslingercalls, VA-werk en VA-matchmaking."
 schema:
   "@context": "https://schema.org"
   "@type": "Person"
@@ -58,7 +59,7 @@ schema:
   <div class="wrap">
     <h2 class="visually-hidden">Wiet in cijfers</h2>
     <div class="stats">
-      <p class="stat mb-0"><span class="stat-num">{{ site.stats.followers }}</span> <span class="stat-label">volgers op Instagram</span></p>
+      <p class="stat mb-0"><span class="stat-num">{% if site.stats.followersPrefix %}<span class="stat-pre">{{ site.stats.followersPrefix }}</span> {% endif %}{{ site.stats.followers }}</span> <span class="stat-label">volgers op Instagram</span></p>
       <p class="stat mb-0"><span class="stat-num">{{ site.stats.views30d }}</span> <span class="stat-label">views per 30 dagen</span></p>
       <p class="stat mb-0"><span class="stat-num">{{ site.stats.storyViews }}</span> <span class="stat-label">kijkers per story</span></p>
       <p class="stat mb-0"><span class="stat-num">{{ site.stats.jarenOndernemer }} jaar</span> <span class="stat-label">ondernemer</span></p>

@@ -4,7 +4,7 @@ permalink: /samenwerken/
 title: "Samenwerken met Wiet | Bloedje eerlijke reviews voor merken"
 ogTitle: "Bloedje eerlijke reviews. Daarom geloven ze me."
 eleventyComputed:
-  description: "Influencer-samenwerking met Wieteke van Diggele: {{ site.stats.followers }} volgers en {{ site.stats.views30d }} views per 30 dagen. Eerlijke reviews in één take, unboxings en video's voor je eigen kanalen."
+  description: "Influencer-samenwerking met Wieteke van Diggele: {{ ((site.stats.followersPrefix or '') ~ ' ' ~ site.stats.followers) | trim }} volgers en {{ site.stats.views30d }} views per 30 dagen. Eerlijke reviews in één take, unboxings en video's voor je eigen kanalen."
 footerTitle: "Durf je het aan?"
 footerLead: "Stuur me een kort bericht met je merk, je product en wat je in gedachten hebt. Is het een match? Dan hoor je kneitersnel van me."
 footerMailLabel: "Mail over een samenwerking"
@@ -37,7 +37,7 @@ footerMailBody: |
       <div class="photo">
         {% img "wiet-discovloer", "Wiet zit lachend op de grond tussen discoballen en houdt een gouden glitterijsje omhoog", "(min-width: 960px) 42vw, 92vw", "eager" %}
       </div>
-      <p class="badge badge-bl"><strong>{{ site.stats.followers }}</strong> <span>volgers op Instagram</span></p>
+      <p class="badge badge-bl">{% if site.stats.followersPrefix %}<span class="badge-pre">{{ site.stats.followersPrefix }}</span>{% endif %}<strong>{{ site.stats.followers }}</strong> <span>volgers op Instagram</span></p>
     </div>
   </div>
 </section>
@@ -52,7 +52,7 @@ footerMailBody: |
       <p class="lead mb-0">Mijn volgers kijken niet voor de perfectie. Ze kijken voor de ongezouten mening, de humor en het sarcasme. En omdat ze mij vertrouwen, vertrouwen ze jouw merk sneller.</p>
     </div>
     <div class="stats">
-      <p class="stat mb-0"><span class="stat-num">{{ site.stats.followers }}</span> <span class="stat-label">volgers op Instagram, en ze zijn bloedje fanatiek</span></p>
+      <p class="stat mb-0"><span class="stat-num">{% if site.stats.followersPrefix %}<span class="stat-pre">{{ site.stats.followersPrefix }}</span> {% endif %}{{ site.stats.followers }}</span> <span class="stat-label">volgers op Instagram, en ze zijn bloedje fanatiek</span></p>
       <p class="stat mb-0"><span class="stat-num">{{ site.stats.views30d }}</span> <span class="stat-label">views per 30 dagen</span></p>
       <p class="stat mb-0"><span class="stat-num">{{ site.stats.storyViews }}</span> <span class="stat-label">kijkers per story</span></p>
       <p class="stat mb-0"><span class="stat-num">4</span> <span class="stat-label">kanalen: Instagram, TikTok, LinkedIn en Facebook</span></p>

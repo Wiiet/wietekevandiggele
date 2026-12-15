@@ -291,6 +291,10 @@ body.menu-open { overflow: hidden; }
 @media (min-width: 860px) { .stats { grid-template-columns: repeat(4, 1fr); } }
 .stat { background: var(--white); padding: clamp(20px, 3vw, 34px); }
 .stat-num { display: block; font-size: clamp(2.1rem, 1.4rem + 2.6vw, 3.6rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1; color: var(--roze); }
+/* Klein woordje vóór een getal, zoals "bijna". Past het niet naast het getal, dan staat het er compact boven. */
+.stat-num:has(> .stat-pre) { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.12em; }
+.stat-pre { font-size: max(0.75rem, 0.32em); letter-spacing: 0; color: var(--s-eyebrow); }
+.badge .badge-pre { margin: 0 0 3px; }
 .stat-label { display: block; margin-top: 10px; font-size: 0.95rem; font-weight: 600; color: var(--s-soft); line-height: 1.3; }
 .stats-note { margin-top: 14px; font-size: 0.88rem; color: var(--s-muted); }
 

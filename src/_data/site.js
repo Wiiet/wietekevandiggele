@@ -11,7 +11,8 @@ export default {
 
   // Cijfers voor merken. Werk ze bij en zet de peildatum erbij.
   stats: {
-    followers: "17.800+", // afgerond naar beneden, zodat het blijft kloppen terwijl Wiet groeit
+    followers: "18.000", // zodra Wiet er echt overheen zit: "18.000+" en followersPrefix leeg maken
+    followersPrefix: "bijna", // klein woordje vóór het volgersaantal; leeg laten ("") als het niet nodig is
     views30d: "2,9 mln",
     storyViews: "4.000+",
     jarenOndernemer: "7",
@@ -32,6 +33,7 @@ export default {
     dipTest: "https://forms.gle/FLyaXEQy8gXZob886",
     wintersporten: "https://www.wintersporten.nl/",
     vergelijker: "https://vergelijker.nl/",
+    leerzameScreensavers: "https://www.youtube.com/@LeerzameScreensavers",
     newsletter: "https://wietekevandiggele.activehosted.com/f/10",
     // Wiets vaste Zoom-room (de pagina /zoom/ linkt hierheen)
     zoom: "https://us06web.zoom.us/j/7637392161",
