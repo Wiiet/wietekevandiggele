@@ -8,15 +8,17 @@ export default {
   kvk: "76209482",
   btw: "NL003067228B57",
   since: 2019,
+  // Jaartal voor de © in de footer. Wordt bij elke publicatie vanzelf het huidige jaar (Nederlandse tijd).
+  year: new Date().toLocaleString("nl-NL", { year: "numeric", timeZone: "Europe/Amsterdam" }),
 
   // Cijfers voor merken. Werk ze bij en zet de peildatum erbij.
   stats: {
-    followers: "18.000", // zodra Wiet er echt overheen zit: "18.000+" en followersPrefix leeg maken
-    followersPrefix: "bijna", // klein woordje vóór het volgersaantal; leeg laten ("") als het niet nodig is
+    followers: "18.200+", // afgerond naar beneden, zodat het blijft kloppen terwijl Wiet groeit
+    followersPrefix: "", // klein woordje vóór het volgersaantal, zoals "bijna"; leeg laten ("") als het niet nodig is
     views30d: "2,9 mln",
     storyViews: "4.000+",
     jarenOndernemer: "7",
-    asOf: "december 2026",
+    asOf: "januari 2027",
   },
 
   prices: {

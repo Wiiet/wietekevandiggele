@@ -4,6 +4,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Elk jaar op 1 januari (01:17 Nederlandse tijd) opnieuw bouwen, zodat het jaartal in de footer vanzelf klopt.
+  # Let op: GitHub zet geplande runs uit als er 60 dagen niets aan de repository verandert.
+  schedule:
+    - cron: "17 0 1 1 *"
 
 permissions:
   contents: read
