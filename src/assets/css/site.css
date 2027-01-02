@@ -508,7 +508,7 @@ body.menu-open { overflow: hidden; }
 .linkpage h1 { font-size: clamp(2.2rem, 1.6rem + 3vw, 3.2rem); margin-bottom: 0.25em; }
 .linkpage .lead { margin: 0 auto 28px; font-size: 1.1rem; }
 .linklist { display: grid; gap: 12px; margin: 0 0 28px; padding: 0; list-style: none; text-align: left; }
-.linklist a {
+.linklist a, .linklist .ll-static {
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
   min-height: 64px; padding: 14px 22px; border-radius: 20px;
   background: var(--white); border: 2px solid transparent; text-decoration: none; font-weight: 700; line-height: 1.25;
@@ -517,7 +517,7 @@ body.menu-open { overflow: hidden; }
 }
 .linklist a:hover { transform: translate(-2px, -2px); box-shadow: calc(var(--knal) + 2px) calc(var(--knal) + 2px) 0 var(--kaart-schaduw); }
 .ll-text { display: block; }
-.linklist a small { display: block; font-weight: 500; color: var(--s-muted); font-size: 0.86rem; margin-top: 2px; }
+.linklist a small, .linklist .ll-static small { display: block; font-weight: 500; color: var(--s-muted); font-size: 0.86rem; margin-top: 2px; }
 .linklist a.hot { background-image: radial-gradient(120% 140% at 15% 0%, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0) 50%); --kaart-schaduw: var(--white); }
 .linklist-label { margin: 26px 0 10px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--s-eyebrow); text-align: left; }
 
@@ -630,7 +630,7 @@ body.menu-open { overflow: hidden; }
    ========================================================================== */
 
 /* Wit: de standaard, en alle witte kaartjes */
-:root, .bg-white, .card, .quote, .steps li, .choice, .rule, .product, .stats, .chips li, .linklist a {
+:root, .bg-white, .card, .quote, .steps li, .choice, .rule, .product, .stats, .chips li, .linklist a, .linklist .ll-static {
   --s-fg: var(--ink);
   --s-head: var(--ink);
   --s-soft: var(--ink-soft);
@@ -648,7 +648,7 @@ body.menu-open { overflow: hidden; }
   --s-pill-bg: var(--oranje);
   --s-pill-fg: var(--ink);
 }
-.bg-white, .card, .quote, .steps li, .choice, .rule, .product, .stats, .chips li, .linklist a { color: var(--s-fg); }
+.bg-white, .card, .quote, .steps li, .choice, .rule, .product, .stats, .chips li, .linklist a, .linklist .ll-static { color: var(--s-fg); }
 .bg-white { background-color: var(--white); --kaart-schaduw: var(--roze); --kaart-rand: var(--roze); }
 
 /* Zachtroze: kop, voet en rustige secties */
